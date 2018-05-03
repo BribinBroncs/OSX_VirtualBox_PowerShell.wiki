@@ -12,4 +12,10 @@ Erase the disk that was created
 ![](https://i.imgur.com/iO7vJ4s.png)
 
 Name the disk something
+![](https://i.imgur.com/WD9nluo.png)
 
+Close the disk utility to go back to the main menu and select "Reinstall macOS"
+![](https://i.imgur.com/QQ3rpoG.png)
+
+Click "Continue"
+![](https://i.imgur.com/BhjmU2i.png)
