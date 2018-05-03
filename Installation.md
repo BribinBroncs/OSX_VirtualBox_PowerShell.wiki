@@ -30,3 +30,4 @@ Wait for installation to finish
 ![](https://i.imgur.com/Ng6wmED.png)
 
 After this has completed the VM will reboot and then boot straight back into the Initial installation menu we started with so we need to power off the VM. 
+![](https://imgur.com/NDfmZfi)
