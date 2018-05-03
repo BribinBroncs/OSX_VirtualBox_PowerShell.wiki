@@ -52,3 +52,11 @@ Wait for the VM to boot
 
 Install should resume
 ![](https://i.imgur.com/GucgrXb.png)
+
+OSX will attempt to restart
+![](https://i.imgur.com/lCvnXG1.png)
+
+Reboot didn't work for me so I just power it off here
+![](https://i.imgur.com/uVyD51w.png)
+
+![](https://i.imgur.com/0W4QwiL.png)
