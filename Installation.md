@@ -2,7 +2,7 @@ Welcome to the OSX_VirtualBox_PowerShell wiki!
 
 Firstly ensure VirtualBox is not running
 
-Run the script it should look like below don't know why the disk creation has errors but it seems to work ok for me. 
+Run the script it should look like below don't know why the disk creation has errors but it seems to work ok for me regardless.
 ![](https://i.imgur.com/ohHOUqB.png)
 
 Start the disk utility when OSX Boots
@@ -19,3 +19,14 @@ Close the disk utility to go back to the main menu and select "Reinstall macOS"
 
 Click "Continue"
 ![](https://i.imgur.com/BhjmU2i.png)
+
+Click "Agree"
+![](https://i.imgur.com/tenAGWO.png)
+
+Select the drive that was erased
+![](https://i.imgur.com/1XH2z54.png)
+
+Wait for installation to finish
+![](https://i.imgur.com/Ng6wmED.png)
+
+After this has completed the VM will reboot and then boot straight back into the Initial installation menu we started with so we need to power off the VM. 
