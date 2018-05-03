@@ -47,3 +47,8 @@ Select System Properties and ensure that "Optical" is selected. . Click OK then 
 Select the install disk at the Clover Boot loader screen
 ![](https://i.imgur.com/paKtRIc.png)
 
+Wait for the VM to boot
+![](https://i.imgur.com/UeD1aYT.png)
+
+Install should resume
+![](https://i.imgur.com/GucgrXb.png)
