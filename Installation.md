@@ -37,3 +37,6 @@ Download the Clover Bootloader ISO from here
 
 Select the settings of the VM and remove the installation disk
 ![](https://i.imgur.com/6xJSuG8.png)
+
+Attach the Clover ISO
+![](https://i.imgur.com/KLJfvwY.png)
