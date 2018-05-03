@@ -44,4 +44,6 @@ Attach the Clover ISO
 Select System Properties and ensure that "Optical" is selected. . Click OK then Power on the virtual machine
 ![](https://i.imgur.com/EJg7zFo.png)
 
+Select the install disk at the Clover Boot loader screen
+![](https://i.imgur.com/paKtRIc.png)
 
