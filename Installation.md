@@ -34,3 +34,6 @@ After this has completed the VM will reboot and then boot straight back into the
 
 Download the Clover Bootloader ISO from here
 [Clover Boot Loader ISO](https://sourceforge.net/projects/cloverefiboot/files/Bootable_ISO/CloverISO-4449.tar.lzma/download)
+
+Select the settings of the VM and remove the installation disk
+![](https://i.imgur.com/6xJSuG8.png)
