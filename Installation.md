@@ -60,3 +60,9 @@ Reboot didn't work for me so I just power it off here
 ![](https://i.imgur.com/uVyD51w.png)
 
 ![](https://i.imgur.com/0W4QwiL.png)
+
+Go into the VM Settings and remove the Optical drive ISO (Clover) it shouldn't be needed anymore
+![](https://i.imgur.com/zOkIVCI.png)
+
+Power back on the VM and you should see the final configuration screen if it all went well. 
+![](blob:https://imgur.com/99f60ddd-b0d1-4a7e-9c12-2f46c8844863)
