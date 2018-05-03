@@ -41,5 +41,6 @@ Select the settings of the VM and remove the installation disk
 Attach the Clover ISO
 ![](https://i.imgur.com/KLJfvwY.png)
 
-Select System Properties and ensure that "Optical" is selected. (Probably should clean up this extra HDD entry at somepoint)
+Select System Properties and ensure that "Optical" is selected. (Probably should clean up this extra HDD entry at somepoint). Click OK then Power on the virtual machine
 ![](https://i.imgur.com/j5yX9jV.png)
+
