@@ -31,3 +31,6 @@ Wait for installation to finish
 
 After this has completed the VM will reboot and then boot straight back into the Initial installation menu we started with so we need to power off the VM. 
 ![](https://i.imgur.com/NDfmZfi.png)
+
+Download the Clover Bootloader ISO from here
+[https://sourceforge.net/projects/cloverefiboot/files/Bootable_ISO/](Clover ISO)
