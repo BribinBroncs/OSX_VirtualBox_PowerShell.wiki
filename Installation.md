@@ -65,4 +65,4 @@ Go into the VM Settings and remove the Optical drive ISO (Clover) it shouldn't b
 ![](https://i.imgur.com/zOkIVCI.png)
 
 Power back on the VM and you should see the final configuration screen if it all went well. 
-![](blob:https://imgur.com/99f60ddd-b0d1-4a7e-9c12-2f46c8844863)
+![](https://i.imgur.com/EJCLltV.png)
