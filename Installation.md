@@ -31,6 +31,3 @@ Wait for installation to finish
 
 After this has completed the VM will reboot and then boot straight back into the Initial installation menu we started with so we need to power off the VM. 
 ![](https://imgur.com/NDfmZfi)
-
-Remove the installation disk
-![](https://imgur.com/6xJSuG8)
